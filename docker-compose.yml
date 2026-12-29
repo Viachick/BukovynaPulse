@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: bukovyna_postgres
+    environment:
+      POSTGRES_DB: bukovynapulse
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgrespassword
+    ports:
+      - "5432:5432"
+    volumes:
+      - bukovyna_pgdata:/var/lib/postgresql/data
+
+volumes:
+  bukovyna_pgdata:

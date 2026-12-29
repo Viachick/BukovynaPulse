@@ -1,0 +1,6 @@
+@BukovynaPulse_HostAddress = http://localhost:5160
+
+GET {{BukovynaPulse_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
