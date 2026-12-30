@@ -7,7 +7,7 @@ COPY . .
 WORKDIR "/src/BukovynaPulse"
 RUN dotnet publish "BukovynaPulse.csproj" -c Release -o /app/publish /p:UseAppHost=false
 
-FROM https://microsoft.com AS final
+FROM ${REGISTRY}.com/dotnet/aspnet:10.0 AS final
 WORKDIR /app
 EXPOSE 8080
 ENV ASPNETCORE_URLS=http://+:8080
