@@ -1,5 +1,5 @@
 # BukovynaPulse — FC Bukovyna Chernivtsi Match Tracker & AI Analyst (.NET 10)
-![.NET 10 Build & Test](https://github.com)
+![.NET 10 Build & Test](https://github.com/Viachick/BukovynaPulse/actions/workflows/dotnet.yml/badge.svg)
 
 An automated Ukrainian Premier League (UPL) analytics backend and bilingual Telegram bot for **FC Bukovyna Chernivtsi** built with **ASP.NET Core 10 (Minimal API)**, **PostgreSQL (EF Core)**, **AngleSharp HTML Scraping**, and **Google Gemini AI**.
 
