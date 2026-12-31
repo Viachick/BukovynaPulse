@@ -38,7 +38,7 @@ if (app.Environment.IsDevelopment())
 	app.MapOpenApi();
 }
 
-app.MapGet("/", () => "BukovynaPulse API (FC Bukovyna Chernivtsi Tracker & AI Analyst) is running!");
+app.MapMethods("/", ["GET", "HEAD"], () => "BukovynaPulse API (FC Bukovyna Chernivtsi Tracker & AI Analyst) is running!");
 app.MapGet("/api/matches", async (AppDbContext db) =>
 	await db.Matches.OrderByDescending(m => m.UtcDate).Take(10).ToListAsync());
 
